@@ -7,10 +7,10 @@
   "selection": "best",
   "coverage": {
     "total": 103,
-    "withResults": 23,
-    "complete": 16,
+    "withResults": 24,
+    "complete": 17,
     "failedOrIncomplete": 7,
-    "noVisibleResult": 80
+    "noVisibleResult": 79
   },
   "entries": [
     {
@@ -126,6 +126,26 @@
         "runId": "1FE082C5",
         "configuration": "p3-release",
         "commit": "a38fbaf3b66e9bca196762df45e3a65762d5362a",
+        "event": "release",
+        "tag": "p3",
+        "workflow": "release.yaml@refs/tags/p3"
+      },
+      "released": true,
+      "caseSetIdentity": null
+    },
+    {
+      "id": "p3-3b32c494ab8c0b14",
+      "name": "LvTianhao",
+      "submittedAt": "2026-11-29T02:44:38+08:00",
+      "metrics": {
+        "rounds": 5171076,
+        "movementSteps": 7185062
+      },
+      "source": {
+        "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/LvTianhao524370910017project/issues/6",
+        "runId": "425866B2",
+        "configuration": "p3-release",
+        "commit": "98ba0a2c89b5790d423f8dc3736cd7aa73bb6efe",
         "event": "release",
         "tag": "p3",
         "workflow": "release.yaml@refs/tags/p3"
@@ -335,5 +355,5 @@
     }
   ],
   "yearId": "2026-fall",
-  "updatedAt": "2026-11-28T18:13:17.625484+00:00"
+  "updatedAt": "2026-11-28T19:13:59.095298+00:00"
 }
