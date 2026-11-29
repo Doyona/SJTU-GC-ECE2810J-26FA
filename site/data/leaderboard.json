@@ -4,7 +4,7 @@
   "years": [
     {
       "demo": false,
-      "updatedAt": "2026-11-29T03:18:21.593710+00:00",
+      "updatedAt": "2026-11-29T08:08:46.917764+00:00",
       "projects": [
         {
           "id": "project-03",
@@ -85,6 +85,26 @@
                 "runId": "86EC422C",
                 "configuration": "p3-release",
                 "commit": "7d5183ca45218d5c616b0f524b4cfe0439f1225e",
+                "event": "release",
+                "tag": "p3",
+                "workflow": "release.yaml@refs/tags/p3"
+              },
+              "released": true,
+              "caseSetIdentity": null
+            },
+            {
+              "id": "p3-88d816df4862368d",
+              "name": "JingRuobei",
+              "submittedAt": "2026-11-29T16:08:17+08:00",
+              "metrics": {
+                "rounds": 5248279,
+                "movementSteps": 7314124
+              },
+              "source": {
+                "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/JingRuobei523111910150project/issues/6",
+                "runId": "A562FD3B",
+                "configuration": "p3-release",
+                "commit": "ab0cc111e01c2ae7f98b34051c0aa18c957f1f64",
                 "event": "release",
                 "tag": "p3",
                 "workflow": "release.yaml@refs/tags/p3"
@@ -395,10 +415,10 @@
           ],
           "coverage": {
             "total": 103,
-            "withResults": 25,
-            "complete": 18,
+            "withResults": 26,
+            "complete": 19,
             "failedOrIncomplete": 7,
-            "noVisibleResult": 78
+            "noVisibleResult": 77
           }
         }
       ],
