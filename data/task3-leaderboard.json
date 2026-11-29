@@ -7,12 +7,32 @@
   "selection": "best",
   "coverage": {
     "total": 103,
-    "withResults": 24,
-    "complete": 17,
+    "withResults": 25,
+    "complete": 18,
     "failedOrIncomplete": 7,
-    "noVisibleResult": 79
+    "noVisibleResult": 78
   },
   "entries": [
+    {
+      "id": "p3-9834adefd41ec361",
+      "name": "HuangZhuoxi",
+      "submittedAt": "2026-11-29T10:48:25+08:00",
+      "metrics": {
+        "rounds": 2546661,
+        "movementSteps": 4258855
+      },
+      "source": {
+        "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/HuangZhuoxi524370910114project/issues/6",
+        "runId": "8565BE68",
+        "configuration": "p3-release",
+        "commit": "61327023a438f83ab979e84f0873bd9a73919bba",
+        "event": "release",
+        "tag": "p3",
+        "workflow": "release.yaml@refs/tags/p3"
+      },
+      "released": true,
+      "caseSetIdentity": null
+    },
     {
       "id": "p3-e2ad542fe7ec75a7",
       "name": "JiChenkai",
@@ -355,5 +375,5 @@
     }
   ],
   "yearId": "2026-fall",
-  "updatedAt": "2026-11-28T19:13:59.095298+00:00"
+  "updatedAt": "2026-11-29T03:18:21.593710+00:00"
 }
