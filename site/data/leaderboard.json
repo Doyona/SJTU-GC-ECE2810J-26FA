@@ -4,7 +4,7 @@
   "years": [
     {
       "demo": false,
-      "updatedAt": "2026-11-30T09:56:11.642682+00:00",
+      "updatedAt": "2026-11-30T10:57:01.877213+00:00",
       "projects": [
         {
           "id": "project-03",
@@ -533,18 +533,38 @@
               "caseSetIdentity": null
             },
             {
+              "id": "p3-20a56dcdfaee5140",
+              "name": "YuLingjia",
+              "submittedAt": "2026-11-30T18:54:35+08:00",
+              "metrics": {
+                "rounds": 2470580,
+                "movementSteps": 4218958
+              },
+              "source": {
+                "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/YuLingjia524370910030project/issues/6",
+                "runId": "68398440",
+                "configuration": "p3-release",
+                "commit": "b1a78f50e8e76e3955794a4ea41dea9a1aa1b338",
+                "event": "release",
+                "tag": "p3",
+                "workflow": "release.yaml@refs/tags/p3"
+              },
+              "released": true,
+              "caseSetIdentity": null
+            },
+            {
               "id": "p3-f11156e146050928",
               "name": "ZhangJin",
-              "submittedAt": "2026-11-30T05:13:47+08:00",
+              "submittedAt": "2026-11-30T18:46:21+08:00",
               "metrics": {
-                "rounds": 3074172,
-                "movementSteps": 4148781
+                "rounds": 2335710,
+                "movementSteps": 4381709
               },
               "source": {
                 "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/ZhangJin524370910020project/issues/6",
-                "runId": "DC3BEC74",
+                "runId": "695D0FC4",
                 "configuration": "p3-release",
-                "commit": "44a2fca80c931ca028e7f9b5f54d2968809fbb26",
+                "commit": "a00f0aa159c0207076e5bacbebef1c1ddad15eec",
                 "event": "release",
                 "tag": "p3",
                 "workflow": "release.yaml@refs/tags/p3"
@@ -596,8 +616,8 @@
           "coverage": {
             "total": 103,
             "withResults": 38,
-            "complete": 28,
-            "failedOrIncomplete": 10,
+            "complete": 29,
+            "failedOrIncomplete": 9,
             "noVisibleResult": 65
           }
         }
