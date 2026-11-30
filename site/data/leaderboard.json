@@ -4,7 +4,7 @@
   "years": [
     {
       "demo": false,
-      "updatedAt": "2026-11-30T04:57:16.012104+00:00",
+      "updatedAt": "2026-11-30T06:02:46.229858+00:00",
       "projects": [
         {
           "id": "project-03",
@@ -32,6 +32,26 @@
             }
           ],
           "entries": [
+            {
+              "id": "p3-272aa720132dd44f",
+              "name": "CaiTianyu",
+              "submittedAt": "2026-11-30T13:16:49+08:00",
+              "metrics": {
+                "rounds": 5045586,
+                "movementSteps": 6949487
+              },
+              "source": {
+                "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/CaiTianyu524370910272project/issues/7",
+                "runId": "9D93A9ED",
+                "configuration": "p3-release",
+                "commit": "4458939507906d25724045257beea13787ea3baf",
+                "event": "release",
+                "tag": "p3",
+                "workflow": "release.yaml@refs/tags/p3"
+              },
+              "released": true,
+              "caseSetIdentity": null
+            },
             {
               "id": "p3-c591202629d2d2a7",
               "name": "ChenZhihao",
@@ -535,10 +555,10 @@
           ],
           "coverage": {
             "total": 103,
-            "withResults": 33,
-            "complete": 25,
-            "failedOrIncomplete": 8,
-            "noVisibleResult": 70
+            "withResults": 35,
+            "complete": 26,
+            "failedOrIncomplete": 9,
+            "noVisibleResult": 68
           }
         }
       ],
