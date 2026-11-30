@@ -4,7 +4,7 @@
   "years": [
     {
       "demo": false,
-      "updatedAt": "2026-11-30T08:43:28.408014+00:00",
+      "updatedAt": "2026-11-30T09:56:11.642682+00:00",
       "projects": [
         {
           "id": "project-03",
@@ -85,6 +85,26 @@
                 "runId": "724C68E9",
                 "configuration": "p3-release",
                 "commit": "dbe1d4a53b17ed696eb6fb29c658c2944c25d450",
+                "event": "release",
+                "tag": "p3",
+                "workflow": "release.yaml@refs/tags/p3"
+              },
+              "released": true,
+              "caseSetIdentity": null
+            },
+            {
+              "id": "p3-82fd3aff059dd3d6",
+              "name": "HuaYiyao",
+              "submittedAt": "2026-11-30T17:36:30+08:00",
+              "metrics": {
+                "rounds": 4660422,
+                "movementSteps": 6641991
+              },
+              "source": {
+                "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/HuaYiyao524370910130project/issues/6",
+                "runId": "C7C2FBCB",
+                "configuration": "p3-release",
+                "commit": "97d357fd71ea0746ce52d5df65e0ea6e730b6dca",
                 "event": "release",
                 "tag": "p3",
                 "workflow": "release.yaml@refs/tags/p3"
@@ -575,10 +595,10 @@
           ],
           "coverage": {
             "total": 103,
-            "withResults": 36,
-            "complete": 27,
-            "failedOrIncomplete": 9,
-            "noVisibleResult": 67
+            "withResults": 38,
+            "complete": 28,
+            "failedOrIncomplete": 10,
+            "noVisibleResult": 65
           }
         }
       ],
