@@ -7,12 +7,32 @@
   "selection": "best",
   "coverage": {
     "total": 103,
-    "withResults": 28,
-    "complete": 21,
-    "failedOrIncomplete": 7,
-    "noVisibleResult": 75
+    "withResults": 33,
+    "complete": 25,
+    "failedOrIncomplete": 8,
+    "noVisibleResult": 70
   },
   "entries": [
+    {
+      "id": "p3-c591202629d2d2a7",
+      "name": "ChenZhihao",
+      "submittedAt": "2026-11-30T12:27:33+08:00",
+      "metrics": {
+        "rounds": 4398167,
+        "movementSteps": 6005414
+      },
+      "source": {
+        "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/ChenZhihao524370910172project/issues/6",
+        "runId": "21E8EC58",
+        "configuration": "p3-release",
+        "commit": "0716f0c406d7b8c3c37c1e2ab968868c2a846b01",
+        "event": "release",
+        "tag": "p3",
+        "workflow": "release.yaml@refs/tags/p3"
+      },
+      "released": true,
+      "caseSetIdentity": null
+    },
     {
       "id": "p3-9834adefd41ec361",
       "name": "HuangZhuoxi",
@@ -116,16 +136,16 @@
     {
       "id": "p3-ed635edfe3924909",
       "name": "LeiRuoxin",
-      "submittedAt": "2026-11-28T17:29:48+08:00",
+      "submittedAt": "2026-11-29T23:21:53+08:00",
       "metrics": {
-        "rounds": 4719811,
-        "movementSteps": 6618426
+        "rounds": 3582622,
+        "movementSteps": 5482594
       },
       "source": {
         "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/LeiRuoxin524370910205project/issues/6",
-        "runId": "69A98BE2",
+        "runId": "14E03F62",
         "configuration": "p3-release",
-        "commit": "345fd3d73194939e28b721f1efcf3cfa7245577a",
+        "commit": "ccab92139f3392b0e364d4ea02af3ec838d70524",
         "event": "release",
         "tag": "p3",
         "workflow": "release.yaml@refs/tags/p3"
@@ -166,6 +186,26 @@
         "runId": "1FE082C5",
         "configuration": "p3-release",
         "commit": "a38fbaf3b66e9bca196762df45e3a65762d5362a",
+        "event": "release",
+        "tag": "p3",
+        "workflow": "release.yaml@refs/tags/p3"
+      },
+      "released": true,
+      "caseSetIdentity": null
+    },
+    {
+      "id": "p3-290d31eff3c34417",
+      "name": "LiuZishan",
+      "submittedAt": "2026-11-30T01:23:47+08:00",
+      "metrics": {
+        "rounds": 2264524,
+        "movementSteps": 4182983
+      },
+      "source": {
+        "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/LiuZishan524370910258project/issues/7",
+        "runId": "0031DF0D",
+        "configuration": "p3-release",
+        "commit": "ad3134f4be3528f16b8dc3a53fccb12a99aece53",
         "event": "release",
         "tag": "p3",
         "workflow": "release.yaml@refs/tags/p3"
@@ -394,6 +434,46 @@
       "caseSetIdentity": null
     },
     {
+      "id": "p3-e73eead4e8471206",
+      "name": "YichenJiang",
+      "submittedAt": "2026-11-30T12:17:31+08:00",
+      "metrics": {
+        "rounds": 5145350,
+        "movementSteps": 7143910
+      },
+      "source": {
+        "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/YichenJiang524370910106project/issues/7",
+        "runId": "A65AA907",
+        "configuration": "p3-release",
+        "commit": "dd4ffc7434ce6220cbd842949832136ca3916170",
+        "event": "release",
+        "tag": "p3",
+        "workflow": "release.yaml@refs/tags/p3"
+      },
+      "released": true,
+      "caseSetIdentity": null
+    },
+    {
+      "id": "p3-f11156e146050928",
+      "name": "ZhangJin",
+      "submittedAt": "2026-11-30T05:13:47+08:00",
+      "metrics": {
+        "rounds": 3074172,
+        "movementSteps": 4148781
+      },
+      "source": {
+        "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/ZhangJin524370910020project/issues/6",
+        "runId": "DC3BEC74",
+        "configuration": "p3-release",
+        "commit": "44a2fca80c931ca028e7f9b5f54d2968809fbb26",
+        "event": "release",
+        "tag": "p3",
+        "workflow": "release.yaml@refs/tags/p3"
+      },
+      "released": true,
+      "caseSetIdentity": null
+    },
+    {
       "id": "p3-c23538ac69573030",
       "name": "ZhangTianqi",
       "submittedAt": "2026-11-27T03:27:13+08:00",
@@ -435,5 +515,5 @@
     }
   ],
   "yearId": "2026-fall",
-  "updatedAt": "2026-11-29T14:23:42.026688+00:00"
+  "updatedAt": "2026-11-30T04:57:16.012104+00:00"
 }
