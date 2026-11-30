@@ -4,7 +4,7 @@
   "years": [
     {
       "demo": false,
-      "updatedAt": "2026-11-30T10:57:01.877213+00:00",
+      "updatedAt": "2026-11-30T11:58:03.793296+00:00",
       "projects": [
         {
           "id": "project-03",
@@ -535,16 +535,16 @@
             {
               "id": "p3-20a56dcdfaee5140",
               "name": "YuLingjia",
-              "submittedAt": "2026-11-30T18:54:35+08:00",
+              "submittedAt": "2026-11-30T19:52:34+08:00",
               "metrics": {
-                "rounds": 2470580,
-                "movementSteps": 4218958
+                "rounds": 2415199,
+                "movementSteps": 4222240
               },
               "source": {
                 "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/YuLingjia524370910030project/issues/6",
-                "runId": "68398440",
+                "runId": "A4B74331",
                 "configuration": "p3-release",
-                "commit": "b1a78f50e8e76e3955794a4ea41dea9a1aa1b338",
+                "commit": "0c02ca4c0b4021d39c6c95899d20191bac016763",
                 "event": "release",
                 "tag": "p3",
                 "workflow": "release.yaml@refs/tags/p3"
