@@ -7,10 +7,10 @@
   "selection": "best",
   "coverage": {
     "total": 103,
-    "withResults": 38,
-    "complete": 29,
+    "withResults": 39,
+    "complete": 30,
     "failedOrIncomplete": 9,
-    "noVisibleResult": 65
+    "noVisibleResult": 64
   },
   "entries": [
     {
@@ -494,6 +494,26 @@
       "caseSetIdentity": null
     },
     {
+      "id": "p3-b391b7f9d8082e12",
+      "name": "YanwenZheng",
+      "submittedAt": "2026-11-30T22:00:48+08:00",
+      "metrics": {
+        "rounds": 3018717,
+        "movementSteps": 4149427
+      },
+      "source": {
+        "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/YanwenZheng523111910062project/issues/7",
+        "runId": "7C80655E",
+        "configuration": "p3-release",
+        "commit": "786d8779185b9b5d53cf19517d7c49964c66d7f8",
+        "event": "release",
+        "tag": "p3",
+        "workflow": "release.yaml@refs/tags/p3"
+      },
+      "released": true,
+      "caseSetIdentity": null
+    },
+    {
       "id": "p3-e73eead4e8471206",
       "name": "YichenJiang",
       "submittedAt": "2026-11-30T12:17:31+08:00",
@@ -595,5 +615,5 @@
     }
   ],
   "yearId": "2026-fall",
-  "updatedAt": "2026-11-30T11:58:03.793296+00:00"
+  "updatedAt": "2026-11-30T14:07:57.477617+00:00"
 }
