@@ -4,7 +4,7 @@
   "years": [
     {
       "demo": false,
-      "updatedAt": "2026-12-01T08:09:51.847448+00:00",
+      "updatedAt": "2026-12-01T08:56:27.459806+00:00",
       "projects": [
         {
           "id": "project-03",
@@ -325,6 +325,26 @@
                 "runId": "0031DF0D",
                 "configuration": "p3-release",
                 "commit": "ad3134f4be3528f16b8dc3a53fccb12a99aece53",
+                "event": "release",
+                "tag": "p3",
+                "workflow": "release.yaml@refs/tags/p3"
+              },
+              "released": true,
+              "caseSetIdentity": null
+            },
+            {
+              "id": "p3-b4b087bcb553410a",
+              "name": "LuYu",
+              "submittedAt": "2026-12-01T16:29:33+08:00",
+              "metrics": {
+                "rounds": 4662631,
+                "movementSteps": 6582617
+              },
+              "source": {
+                "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/LuYu524490910021project/issues/6",
+                "runId": "5968489F",
+                "configuration": "p3-release",
+                "commit": "0f549da262a4a65df4baf3a214ffcb5169a92c21",
                 "event": "release",
                 "tag": "p3",
                 "workflow": "release.yaml@refs/tags/p3"
@@ -676,8 +696,8 @@
           "coverage": {
             "total": 103,
             "withResults": 42,
-            "complete": 32,
-            "failedOrIncomplete": 10,
+            "complete": 33,
+            "failedOrIncomplete": 9,
             "noVisibleResult": 61
           }
         }
