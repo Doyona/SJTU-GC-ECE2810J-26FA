@@ -4,7 +4,7 @@
   "years": [
     {
       "demo": false,
-      "updatedAt": "2026-12-01T18:00:29.368941+00:00",
+      "updatedAt": "2026-12-01T21:47:24.911626+00:00",
       "projects": [
         {
           "id": "project-03",
@@ -735,16 +735,16 @@
             {
               "id": "p3-d50a495bb1c0ba9c",
               "name": "ZhouYuanchi",
-              "submittedAt": "2026-12-02T01:42:22+08:00",
+              "submittedAt": "2026-12-02T03:22:58+08:00",
               "metrics": {
-                "rounds": 2418342,
-                "movementSteps": 4458655
+                "rounds": 2318403,
+                "movementSteps": 4279535
               },
               "source": {
                 "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/ZhouYuanchi524370910184project/issues/6",
-                "runId": "E3A2AE9A",
+                "runId": "8A733BB2",
                 "configuration": "p3-release",
-                "commit": "411c2d2e769742454218b67273c2b77e576a5330",
+                "commit": "c3ef05079b49bcface141a6d12ef7e3a5f5ecd5d",
                 "event": "release",
                 "tag": "p3",
                 "workflow": "release.yaml@refs/tags/p3"
