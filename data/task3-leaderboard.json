@@ -7,10 +7,10 @@
   "selection": "best",
   "coverage": {
     "total": 103,
-    "withResults": 40,
-    "complete": 31,
-    "failedOrIncomplete": 9,
-    "noVisibleResult": 63
+    "withResults": 42,
+    "complete": 32,
+    "failedOrIncomplete": 10,
+    "noVisibleResult": 61
   },
   "entries": [
     {
@@ -86,6 +86,26 @@
         "runId": "C7C2FBCB",
         "configuration": "p3-release",
         "commit": "97d357fd71ea0746ce52d5df65e0ea6e730b6dca",
+        "event": "release",
+        "tag": "p3",
+        "workflow": "release.yaml@refs/tags/p3"
+      },
+      "released": true,
+      "caseSetIdentity": null
+    },
+    {
+      "id": "p3-cb01727139cbae55",
+      "name": "HuangYapeng",
+      "submittedAt": "2026-12-01T14:39:02+08:00",
+      "metrics": {
+        "rounds": 4715075,
+        "movementSteps": 6604366
+      },
+      "source": {
+        "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/HuangYapeng524370910220project/issues/6",
+        "runId": "DA929BCB",
+        "configuration": "p3-release",
+        "commit": "ade820537bdbb701e4a136aade59228bdf92eff7",
         "event": "release",
         "tag": "p3",
         "workflow": "release.yaml@refs/tags/p3"
@@ -176,16 +196,16 @@
     {
       "id": "p3-88d816df4862368d",
       "name": "JingRuobei",
-      "submittedAt": "2026-11-29T16:08:17+08:00",
+      "submittedAt": "2026-12-01T15:40:30+08:00",
       "metrics": {
-        "rounds": 5248279,
-        "movementSteps": 7314124
+        "rounds": 5211633,
+        "movementSteps": 7247616
       },
       "source": {
         "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/JingRuobei523111910150project/issues/6",
-        "runId": "A562FD3B",
+        "runId": "BC8654FD",
         "configuration": "p3-release",
-        "commit": "ab0cc111e01c2ae7f98b34051c0aa18c957f1f64",
+        "commit": "e87ef64f884a22fff85f38153e693a065b8fd4e8",
         "event": "release",
         "tag": "p3",
         "workflow": "release.yaml@refs/tags/p3"
@@ -635,5 +655,5 @@
     }
   ],
   "yearId": "2026-fall",
-  "updatedAt": "2026-12-01T03:23:02.149083+00:00"
+  "updatedAt": "2026-12-01T08:09:51.847448+00:00"
 }
