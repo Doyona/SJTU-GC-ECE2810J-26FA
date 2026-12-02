@@ -4,7 +4,7 @@
   "years": [
     {
       "demo": false,
-      "updatedAt": "2026-12-02T07:13:51.616427+00:00",
+      "updatedAt": "2026-12-02T09:24:19.775859+00:00",
       "projects": [
         {
           "id": "project-03",
@@ -353,6 +353,26 @@
               "caseSetIdentity": null
             },
             {
+              "id": "p3-325b707b47407e35",
+              "name": "LuMingxiang",
+              "submittedAt": "2026-12-02T17:02:58+08:00",
+              "metrics": {
+                "rounds": 5171609,
+                "movementSteps": 7109645
+              },
+              "source": {
+                "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/LuMingxiang524370910094project/issues/7",
+                "runId": "6FA467CA",
+                "configuration": "p3-release",
+                "commit": "93ede2fabd53e1ca29fd5ad3fbc1d72fd59a7731",
+                "event": "release",
+                "tag": "p3",
+                "workflow": "release.yaml@refs/tags/p3"
+              },
+              "released": true,
+              "caseSetIdentity": null
+            },
+            {
               "id": "p3-b4b087bcb553410a",
               "name": "LuYu",
               "submittedAt": "2026-12-02T13:10:46+08:00",
@@ -495,16 +515,16 @@
             {
               "id": "p3-6162559652199b53",
               "name": "WuDayu",
-              "submittedAt": "2026-11-26T15:49:00+08:00",
+              "submittedAt": "2026-12-02T16:29:36+08:00",
               "metrics": {
-                "rounds": 4615239,
-                "movementSteps": 6368942
+                "rounds": 3074229,
+                "movementSteps": 4150019
               },
               "source": {
                 "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/WuDayu524370910269project/issues/6",
-                "runId": "720B2B70",
+                "runId": "E8112884",
                 "configuration": "p3-release",
-                "commit": "6716d46a1b4473dc7c65255ea723788dba736dd3",
+                "commit": "92333b6ddaba44b174273119b59ffc9d96343d5d",
                 "event": "release",
                 "tag": "p3",
                 "workflow": "release.yaml@refs/tags/p3"
@@ -815,10 +835,10 @@
           ],
           "coverage": {
             "total": 103,
-            "withResults": 46,
-            "complete": 39,
+            "withResults": 47,
+            "complete": 40,
             "failedOrIncomplete": 7,
-            "noVisibleResult": 57
+            "noVisibleResult": 56
           }
         }
       ],
