@@ -4,7 +4,7 @@
   "years": [
     {
       "demo": false,
-      "updatedAt": "2026-12-03T14:37:04.653874+00:00",
+      "updatedAt": "2026-12-03T18:24:04.094677+00:00",
       "projects": [
         {
           "id": "project-03",
@@ -315,16 +315,16 @@
             {
               "id": "p3-ed635edfe3924909",
               "name": "LeiRuoxin",
-              "submittedAt": "2026-12-02T11:07:51+08:00",
+              "submittedAt": "2026-12-03T23:53:14+08:00",
               "metrics": {
-                "rounds": 2975410,
-                "movementSteps": 4446969
+                "rounds": 2972516,
+                "movementSteps": 4446925
               },
               "source": {
                 "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/LeiRuoxin524370910205project/issues/6",
-                "runId": "52E7B604",
+                "runId": "35CFB09E",
                 "configuration": "p3-release",
-                "commit": "2e85d3b0f5eb1b85d0871b7bc0cdc70938d9b758",
+                "commit": "dc9908c20b09e1f49f38f309133c1d6c1b33aa06",
                 "event": "release",
                 "tag": "p3",
                 "workflow": "release.yaml@refs/tags/p3"
