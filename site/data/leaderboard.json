@@ -4,7 +4,7 @@
   "years": [
     {
       "demo": false,
-      "updatedAt": "2026-12-03T19:25:00.185792+00:00",
+      "updatedAt": "2026-12-03T21:12:09.769294+00:00",
       "projects": [
         {
           "id": "project-03",
@@ -795,16 +795,16 @@
             {
               "id": "p3-e73eead4e8471206",
               "name": "YichenJiang",
-              "submittedAt": "2026-12-01T20:31:56+08:00",
+              "submittedAt": "2026-12-04T03:52:12+08:00",
               "metrics": {
-                "rounds": 2926132,
-                "movementSteps": 5437147
+                "rounds": 2926116,
+                "movementSteps": 5437174
               },
               "source": {
                 "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/YichenJiang524370910106project/issues/7",
-                "runId": "2AF71E21",
+                "runId": "B21E510A",
                 "configuration": "p3-release",
-                "commit": "59e201edb73df2ae14f4d5298ab82c53d3fb3b39",
+                "commit": "6a4857bb71ff3ac0e416f6de5373a74e34c577ce",
                 "event": "release",
                 "tag": "p3",
                 "workflow": "release.yaml@refs/tags/p3"
@@ -815,16 +815,16 @@
             {
               "id": "p3-d945667728a5bd8e",
               "name": "YingYujie",
-              "submittedAt": "2026-12-04T03:14:38+08:00",
+              "submittedAt": "2026-12-04T03:37:04+08:00",
               "metrics": {
-                "rounds": 5248279,
-                "movementSteps": 7322155
+                "rounds": 5177826,
+                "movementSteps": 7191904
               },
               "source": {
                 "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/YingYujie524370910264project/issues/6",
-                "runId": "0F7307F6",
+                "runId": "EEB157FB",
                 "configuration": "p3-release",
-                "commit": "905f0b42875921f34bf2c2f3cfc4d87519711016",
+                "commit": "7e499b29072a4a20095050d1f5bf4b255dcb064b",
                 "event": "release",
                 "tag": "p3",
                 "workflow": "release.yaml@refs/tags/p3"
