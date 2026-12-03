@@ -4,7 +4,7 @@
   "years": [
     {
       "demo": false,
-      "updatedAt": "2026-12-03T11:46:17.217521+00:00",
+      "updatedAt": "2026-12-03T13:13:43.302271+00:00",
       "projects": [
         {
           "id": "project-03",
@@ -375,16 +375,16 @@
             {
               "id": "p3-79f92c7647712941",
               "name": "LiangBowen",
-              "submittedAt": "2026-12-03T13:32:22+08:00",
+              "submittedAt": "2026-12-03T20:56:13+08:00",
               "metrics": {
-                "rounds": 5248279,
-                "movementSteps": 7314124
+                "rounds": 5177826,
+                "movementSteps": 7191904
               },
               "source": {
                 "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/LiangBowen524370910036project/issues/7",
-                "runId": "55B761FB",
+                "runId": "1C09567B",
                 "configuration": "p3-release",
-                "commit": "726258a9903c896ebc6b664b0e2ca26bc5156e88",
+                "commit": "227c5395a6bb51c5431a3ac397ecf4e8c6853b93",
                 "event": "release",
                 "tag": "p3",
                 "workflow": "release.yaml@refs/tags/p3"
