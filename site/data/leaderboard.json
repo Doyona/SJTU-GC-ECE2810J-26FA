@@ -4,7 +4,7 @@
   "years": [
     {
       "demo": false,
-      "updatedAt": "2026-12-03T18:24:04.094677+00:00",
+      "updatedAt": "2026-12-03T19:25:00.185792+00:00",
       "projects": [
         {
           "id": "project-03",
@@ -813,6 +813,26 @@
               "caseSetIdentity": null
             },
             {
+              "id": "p3-d945667728a5bd8e",
+              "name": "YingYujie",
+              "submittedAt": "2026-12-04T03:14:38+08:00",
+              "metrics": {
+                "rounds": 5248279,
+                "movementSteps": 7322155
+              },
+              "source": {
+                "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/YingYujie524370910264project/issues/6",
+                "runId": "0F7307F6",
+                "configuration": "p3-release",
+                "commit": "905f0b42875921f34bf2c2f3cfc4d87519711016",
+                "event": "release",
+                "tag": "p3",
+                "workflow": "release.yaml@refs/tags/p3"
+              },
+              "released": true,
+              "caseSetIdentity": null
+            },
+            {
               "id": "p3-20a56dcdfaee5140",
               "name": "YuLingjia",
               "submittedAt": "2026-11-30T19:52:34+08:00",
@@ -955,10 +975,10 @@
           ],
           "coverage": {
             "total": 103,
-            "withResults": 57,
-            "complete": 46,
+            "withResults": 58,
+            "complete": 47,
             "failedOrIncomplete": 11,
-            "noVisibleResult": 46
+            "noVisibleResult": 45
           }
         }
       ],
