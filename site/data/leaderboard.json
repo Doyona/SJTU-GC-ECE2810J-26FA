@@ -4,7 +4,7 @@
   "years": [
     {
       "demo": false,
-      "updatedAt": "2026-12-03T10:44:53.331770+00:00",
+      "updatedAt": "2026-12-03T11:46:17.217521+00:00",
       "projects": [
         {
           "id": "project-03",
@@ -955,10 +955,10 @@
           ],
           "coverage": {
             "total": 103,
-            "withResults": 55,
+            "withResults": 56,
             "complete": 46,
-            "failedOrIncomplete": 9,
-            "noVisibleResult": 48
+            "failedOrIncomplete": 10,
+            "noVisibleResult": 47
           }
         }
       ],
