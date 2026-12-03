@@ -4,7 +4,7 @@
   "years": [
     {
       "demo": false,
-      "updatedAt": "2026-12-02T13:05:23.495842+00:00",
+      "updatedAt": "2026-12-03T06:11:41.906061+00:00",
       "projects": [
         {
           "id": "project-03",
@@ -75,16 +75,16 @@
             {
               "id": "p3-c591202629d2d2a7",
               "name": "ChenZhihao",
-              "submittedAt": "2026-12-02T13:18:12+08:00",
+              "submittedAt": "2026-12-02T23:25:49+08:00",
               "metrics": {
-                "rounds": 2238958,
-                "movementSteps": 4170469
+                "rounds": 2223076,
+                "movementSteps": 4138167
               },
               "source": {
                 "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/ChenZhihao524370910172project/issues/6",
-                "runId": "84C6F31E",
+                "runId": "1B3B8F27",
                 "configuration": "p3-release",
-                "commit": "e22b094747840398a632c864c09bf828ca3f0739",
+                "commit": "31b45991d8dcd331b2d41705b635b175f36ffe80",
                 "event": "release",
                 "tag": "p3",
                 "workflow": "release.yaml@refs/tags/p3"
@@ -95,16 +95,16 @@
             {
               "id": "p3-00803b8ea8d65eac",
               "name": "HeYubin",
-              "submittedAt": "2026-12-01T23:32:41+08:00",
+              "submittedAt": "2026-12-02T21:31:20+08:00",
               "metrics": {
-                "rounds": 2779286,
-                "movementSteps": 5193461
+                "rounds": 2705625,
+                "movementSteps": 5043588
               },
               "source": {
                 "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/HeYubin524370910226project/issues/6",
-                "runId": "876E5768",
+                "runId": "C92A1BFB",
                 "configuration": "p3-release",
-                "commit": "cf5a3d3eea09d89c779e66d85be41e3e1b2bf1b5",
+                "commit": "2833348fac4b025943ba12eeaca92f28844d19a6",
                 "event": "release",
                 "tag": "p3",
                 "workflow": "release.yaml@refs/tags/p3"
@@ -233,6 +233,26 @@
               "caseSetIdentity": null
             },
             {
+              "id": "p3-51fab6f201d1a5d4",
+              "name": "JinYufeng",
+              "submittedAt": "2026-12-03T00:33:14+08:00",
+              "metrics": {
+                "rounds": 5035236,
+                "movementSteps": 7225328
+              },
+              "source": {
+                "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/JinYufeng524370910050project/issues/6",
+                "runId": "20E3648B",
+                "configuration": "p3-release",
+                "commit": "060f623f67fe8faa814cc807e245e752d81e9ca4",
+                "event": "release",
+                "tag": "p3",
+                "workflow": "release.yaml@refs/tags/p3"
+              },
+              "released": true,
+              "caseSetIdentity": null
+            },
+            {
               "id": "p3-88d816df4862368d",
               "name": "JingRuobei",
               "submittedAt": "2026-12-02T19:14:33+08:00",
@@ -333,6 +353,26 @@
               "caseSetIdentity": null
             },
             {
+              "id": "p3-79f92c7647712941",
+              "name": "LiangBowen",
+              "submittedAt": "2026-12-03T13:32:22+08:00",
+              "metrics": {
+                "rounds": 5248279,
+                "movementSteps": 7314124
+              },
+              "source": {
+                "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/LiangBowen524370910036project/issues/7",
+                "runId": "55B761FB",
+                "configuration": "p3-release",
+                "commit": "726258a9903c896ebc6b664b0e2ca26bc5156e88",
+                "event": "release",
+                "tag": "p3",
+                "workflow": "release.yaml@refs/tags/p3"
+              },
+              "released": true,
+              "caseSetIdentity": null
+            },
+            {
               "id": "p3-290d31eff3c34417",
               "name": "LiuZishan",
               "submittedAt": "2026-11-30T01:23:47+08:00",
@@ -355,14 +395,14 @@
             {
               "id": "p3-325b707b47407e35",
               "name": "LuMingxiang",
-              "submittedAt": "2026-12-02T17:02:58+08:00",
+              "submittedAt": "2026-12-03T11:35:21+08:00",
               "metrics": {
-                "rounds": 5171609,
-                "movementSteps": 7109645
+                "rounds": 5167004,
+                "movementSteps": 7105040
               },
               "source": {
                 "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/LuMingxiang524370910094project/issues/7",
-                "runId": "6FA467CA",
+                "runId": "03B790CB",
                 "configuration": "p3-release",
                 "commit": "93ede2fabd53e1ca29fd5ad3fbc1d72fd59a7731",
                 "event": "release",
@@ -573,6 +613,26 @@
               "caseSetIdentity": null
             },
             {
+              "id": "p3-5273cb4adfaf9be0",
+              "name": "WuYutao",
+              "submittedAt": "2026-12-02T21:52:43+08:00",
+              "metrics": {
+                "rounds": 3104079,
+                "movementSteps": 4274048
+              },
+              "source": {
+                "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/WuYutao524370910173project/issues/7",
+                "runId": "38A9C456",
+                "configuration": "p3-release",
+                "commit": "d074b3c3528dc677d10428bfd07a54bf04282992",
+                "event": "release",
+                "tag": "p3",
+                "workflow": "release.yaml@refs/tags/p3"
+              },
+              "released": true,
+              "caseSetIdentity": null
+            },
+            {
               "id": "p3-339f8e838e20c95f",
               "name": "XieHou",
               "submittedAt": "2026-11-26T14:56:19+08:00",
@@ -615,16 +675,16 @@
             {
               "id": "p3-622e75c2fdc26762",
               "name": "XuLuming",
-              "submittedAt": "2026-12-02T01:41:07+08:00",
+              "submittedAt": "2026-12-03T11:43:05+08:00",
               "metrics": {
-                "rounds": 2864515,
-                "movementSteps": 4137693
+                "rounds": 2164018,
+                "movementSteps": 4029194
               },
               "source": {
                 "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/XuLuming524370910200project/issues/7",
-                "runId": "35A4E567",
+                "runId": "C7AB0E4C",
                 "configuration": "p3-release",
-                "commit": "714e99aa595533e2b9167322703cc5cad9502162",
+                "commit": "98d4a89866f8e9955c0fd84089ccab0a3970c858",
                 "event": "release",
                 "tag": "p3",
                 "workflow": "release.yaml@refs/tags/p3"
@@ -775,16 +835,16 @@
             {
               "id": "p3-0a692ca364998f15",
               "name": "ZhangRunzhe",
-              "submittedAt": "2026-12-02T00:35:17+08:00",
+              "submittedAt": "2026-12-03T02:41:49+08:00",
               "metrics": {
-                "rounds": 2232063,
-                "movementSteps": 4148458
+                "rounds": 2225708,
+                "movementSteps": 4136045
               },
               "source": {
                 "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/ZhangRunzhe524370910140project/issues/6",
-                "runId": "4BE0BF68",
+                "runId": "8CD0A0BB",
                 "configuration": "p3-release",
-                "commit": "ea8341d50aafe8da19fde4a5275e225bff234eda",
+                "commit": "2947201dc08e1b0202e912182c720181aceae9d5",
                 "event": "release",
                 "tag": "p3",
                 "workflow": "release.yaml@refs/tags/p3"
@@ -815,16 +875,16 @@
             {
               "id": "p3-1b82e863b707f716",
               "name": "ZhangZhongqi",
-              "submittedAt": "2026-11-24T02:13:07+08:00",
+              "submittedAt": "2026-12-03T11:36:09+08:00",
               "metrics": {
-                "rounds": 5177826,
-                "movementSteps": 7191904
+                "rounds": 2329488,
+                "movementSteps": 4342393
               },
               "source": {
                 "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/ZhangZhongqi524370910201project/issues/6",
-                "runId": "42456BA8",
+                "runId": "B9DB3766",
                 "configuration": "p3-release",
-                "commit": "d79ab11612d18dae80f01d7cdc1f685ac2dbf1d8",
+                "commit": "b627f82a0687fd23a152b97d3fe753014371527a",
                 "event": "release",
                 "tag": "p3",
                 "workflow": "release.yaml@refs/tags/p3"
@@ -875,10 +935,10 @@
           ],
           "coverage": {
             "total": 103,
-            "withResults": 50,
-            "complete": 42,
+            "withResults": 53,
+            "complete": 45,
             "failedOrIncomplete": 8,
-            "noVisibleResult": 53
+            "noVisibleResult": 50
           }
         }
       ],
