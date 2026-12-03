@@ -4,7 +4,7 @@
   "years": [
     {
       "demo": false,
-      "updatedAt": "2026-12-03T13:13:43.302271+00:00",
+      "updatedAt": "2026-12-03T14:37:04.653874+00:00",
       "projects": [
         {
           "id": "project-03",
@@ -715,16 +715,16 @@
             {
               "id": "p3-48cb980bc9437acf",
               "name": "XuSuyi",
-              "submittedAt": "2026-11-25T17:19:11+08:00",
+              "submittedAt": "2026-12-03T22:32:36+08:00",
               "metrics": {
-                "rounds": 5177826,
-                "movementSteps": 7191904
+                "rounds": 2415199,
+                "movementSteps": 4222240
               },
               "source": {
                 "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/XuSuyi524370910004project/issues/7",
-                "runId": "5C8ADCC8",
+                "runId": "99FB6F50",
                 "configuration": "p3-release",
-                "commit": "264ceb1ca668a565f06579d8f1449de5840152c8",
+                "commit": "874b16351630966c4af7f8010bdb0fd38d15fd14",
                 "event": "release",
                 "tag": "p3",
                 "workflow": "release.yaml@refs/tags/p3"
@@ -955,10 +955,10 @@
           ],
           "coverage": {
             "total": 103,
-            "withResults": 56,
+            "withResults": 57,
             "complete": 46,
-            "failedOrIncomplete": 10,
-            "noVisibleResult": 47
+            "failedOrIncomplete": 11,
+            "noVisibleResult": 46
           }
         }
       ],
