@@ -7,10 +7,10 @@
   "selection": "best",
   "coverage": {
     "total": 103,
-    "withResults": 58,
-    "complete": 47,
+    "withResults": 59,
+    "complete": 48,
     "failedOrIncomplete": 11,
-    "noVisibleResult": 45
+    "noVisibleResult": 44
   },
   "entries": [
     {
@@ -236,16 +236,16 @@
     {
       "id": "p3-51fab6f201d1a5d4",
       "name": "JinYufeng",
-      "submittedAt": "2026-12-03T00:33:14+08:00",
+      "submittedAt": "2026-12-04T11:02:39+08:00",
       "metrics": {
-        "rounds": 5035236,
-        "movementSteps": 7225328
+        "rounds": 3725261,
+        "movementSteps": 6941175
       },
       "source": {
         "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/JinYufeng524370910050project/issues/6",
-        "runId": "20E3648B",
+        "runId": "3842EF2D",
         "configuration": "p3-release",
-        "commit": "060f623f67fe8faa814cc807e245e752d81e9ca4",
+        "commit": "308d87a6cc90e1b14631beb21dbe9366ed7270fe",
         "event": "release",
         "tag": "p3",
         "workflow": "release.yaml@refs/tags/p3"
@@ -814,6 +814,26 @@
       "caseSetIdentity": null
     },
     {
+      "id": "p3-792ce3a5c835a562",
+      "name": "YouchenJiang",
+      "submittedAt": "2026-12-04T10:53:36+08:00",
+      "metrics": {
+        "rounds": 3446062,
+        "movementSteps": 5332013
+      },
+      "source": {
+        "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/YouchenJiang523010910113project/issues/6",
+        "runId": "D1A33A9B",
+        "configuration": "p3-release",
+        "commit": "76a75a3da220d73a37dc68be55f9e1842dcf3c05",
+        "event": "release",
+        "tag": "p3",
+        "workflow": "release.yaml@refs/tags/p3"
+      },
+      "released": true,
+      "caseSetIdentity": null
+    },
+    {
       "id": "p3-20a56dcdfaee5140",
       "name": "YuLingjia",
       "submittedAt": "2026-11-30T19:52:34+08:00",
@@ -955,5 +975,5 @@
     }
   ],
   "yearId": "2026-fall",
-  "updatedAt": "2026-12-03T21:12:09.769294+00:00"
+  "updatedAt": "2026-12-04T03:32:04.758687+00:00"
 }
