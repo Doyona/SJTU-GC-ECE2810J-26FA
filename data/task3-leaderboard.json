@@ -876,16 +876,16 @@
     {
       "id": "p3-08fb83232c20e0d4",
       "name": "YusifMammadov",
-      "submittedAt": "2026-12-04T12:21:05+08:00",
+      "submittedAt": "2026-12-04T14:30:19+08:00",
       "metrics": {
-        "rounds": 2843804,
-        "movementSteps": 4136023
+        "rounds": 2260465,
+        "movementSteps": 4092998
       },
       "source": {
         "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/YusifMammadov524370990044project/issues/6",
-        "runId": "C8AE442D",
+        "runId": "F8B6AA48",
         "configuration": "p3-release",
-        "commit": "95c78631dbd905ecf95c533c995e61f91669d006",
+        "commit": "4cfe894dab55d9a93cdafe030afeefe6e7ba5674",
         "event": "release",
         "tag": "p3",
         "workflow": "release.yaml@refs/tags/p3"
@@ -1015,5 +1015,5 @@
     }
   ],
   "yearId": "2026-fall",
-  "updatedAt": "2026-12-04T05:50:44.471484+00:00"
+  "updatedAt": "2026-12-04T07:14:17.791434+00:00"
 }
