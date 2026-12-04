@@ -7,10 +7,10 @@
   "selection": "best",
   "coverage": {
     "total": 103,
-    "withResults": 62,
-    "complete": 50,
+    "withResults": 63,
+    "complete": 51,
     "failedOrIncomplete": 12,
-    "noVisibleResult": 41
+    "noVisibleResult": 40
   },
   "entries": [
     {
@@ -416,16 +416,16 @@
     {
       "id": "p3-b4b087bcb553410a",
       "name": "LuYu",
-      "submittedAt": "2026-12-02T13:10:46+08:00",
+      "submittedAt": "2026-12-04T16:18:27+08:00",
       "metrics": {
-        "rounds": 3353481,
-        "movementSteps": 5719732
+        "rounds": 2666509,
+        "movementSteps": 4608315
       },
       "source": {
         "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/LuYu524490910021project/issues/6",
-        "runId": "7762F7CC",
+        "runId": "297658CC",
         "configuration": "p3-release",
-        "commit": "af3955ebdb8d1090a0b71e68a919c4be3238c8be",
+        "commit": "52becaa35b8ee9fa2f80532bdc1231ce14a4653f",
         "event": "release",
         "tag": "p3",
         "workflow": "release.yaml@refs/tags/p3"
@@ -456,16 +456,16 @@
     {
       "id": "p3-236ed7be7b1277b0",
       "name": "MaYihao",
-      "submittedAt": "2026-12-02T18:17:09+08:00",
+      "submittedAt": "2026-12-04T16:35:49+08:00",
       "metrics": {
-        "rounds": 5148388,
-        "movementSteps": 7150520
+        "rounds": 5029024,
+        "movementSteps": 6942449
       },
       "source": {
         "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/MaYihao524370910259project/issues/6",
-        "runId": "5D7147D1",
+        "runId": "FE3F3B07",
         "configuration": "p3-release",
-        "commit": "9f9c85cdb2e20596681d8fc76509b4b1d5cdbb99",
+        "commit": "c57a330282bf1d745d96ea486e1b73e320da4823",
         "event": "release",
         "tag": "p3",
         "workflow": "release.yaml@refs/tags/p3"
@@ -756,16 +756,16 @@
     {
       "id": "p3-35e4c1fa3c201f42",
       "name": "YangShuzhe",
-      "submittedAt": "2026-12-02T12:17:12+08:00",
+      "submittedAt": "2026-12-04T17:20:53+08:00",
       "metrics": {
-        "rounds": 3125821,
-        "movementSteps": 4174846
+        "rounds": 2237856,
+        "movementSteps": 4173722
       },
       "source": {
         "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/YangShuzhe524370910178project/issues/7",
-        "runId": "9C9F9732",
+        "runId": "7844174C",
         "configuration": "p3-release",
-        "commit": "32dca21cf9ebe34220570c8e6335adb1558cd3ad",
+        "commit": "69bb7d2b3a083e51ecbb5750a42c2235ce62011b",
         "event": "release",
         "tag": "p3",
         "workflow": "release.yaml@refs/tags/p3"
@@ -836,16 +836,16 @@
     {
       "id": "p3-792ce3a5c835a562",
       "name": "YouchenJiang",
-      "submittedAt": "2026-12-04T13:21:54+08:00",
+      "submittedAt": "2026-12-04T16:04:48+08:00",
       "metrics": {
-        "rounds": 2627499,
-        "movementSteps": 4975318
+        "rounds": 2454772,
+        "movementSteps": 4639192
       },
       "source": {
         "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/YouchenJiang523010910113project/issues/6",
-        "runId": "503D99BD",
+        "runId": "FEFD03F8",
         "configuration": "p3-release",
-        "commit": "ea046a7fc4c027912a7892d301e8736f65dc0e24",
+        "commit": "6e88ec8a3419cd1bcccdc9ff9ccf08a0f5639aef",
         "event": "release",
         "tag": "p3",
         "workflow": "release.yaml@refs/tags/p3"
@@ -866,6 +866,26 @@
         "runId": "A4B74331",
         "configuration": "p3-release",
         "commit": "0c02ca4c0b4021d39c6c95899d20191bac016763",
+        "event": "release",
+        "tag": "p3",
+        "workflow": "release.yaml@refs/tags/p3"
+      },
+      "released": true,
+      "caseSetIdentity": null
+    },
+    {
+      "id": "p3-11ed3b14ec6473c8",
+      "name": "YuMa",
+      "submittedAt": "2026-12-04T16:38:28+08:00",
+      "metrics": {
+        "rounds": 3165303,
+        "movementSteps": 4228536
+      },
+      "source": {
+        "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/YuMa524370910059project/issues/7",
+        "runId": "E6B35C48",
+        "configuration": "p3-release",
+        "commit": "66a3bea93c543006e9bd671e59138bde6a90888d",
         "event": "release",
         "tag": "p3",
         "workflow": "release.yaml@refs/tags/p3"
@@ -1015,5 +1035,5 @@
     }
   ],
   "yearId": "2026-fall",
-  "updatedAt": "2026-12-04T07:14:17.791434+00:00"
+  "updatedAt": "2026-12-04T09:30:26.157774+00:00"
 }
