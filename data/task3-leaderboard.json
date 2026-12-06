@@ -8,8 +8,8 @@
   "coverage": {
     "total": 103,
     "withResults": 77,
-    "complete": 62,
-    "failedOrIncomplete": 15,
+    "complete": 63,
+    "failedOrIncomplete": 14,
     "noVisibleResult": 26
   },
   "entries": [
@@ -1252,8 +1252,29 @@
       },
       "released": true,
       "caseSetIdentity": null
+    },
+    {
+      "id": "p3-a7106e0924ed7500",
+      "name": "YuxinXu",
+      "submittedAt": "2026-12-06T00:13:39+08:00",
+      "metrics": {
+        "rounds": 2310914,
+        "movementSteps": 4293175
+      },
+      "source": {
+        "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/YuxinXu524370910073project/issues/6",
+        "runId": "4FB232ED",
+        "configuration": "p3-release",
+        "commit": "c57d6be2fe8fdc421abecbca4477ec17da09f0d6",
+        "event": "release",
+        "tag": "p3.13",
+        "workflow": "release.yaml@refs/tags/p3.13",
+        "registration": "user-approved-release-exception-2026-12-06"
+      },
+      "released": true,
+      "caseSetIdentity": null
     }
   ],
   "yearId": "2026-fall",
-  "updatedAt": "2026-12-06T01:27:10.682556+00:00"
+  "updatedAt": "2026-12-06T03:10:12.023938+00:00"
 }
