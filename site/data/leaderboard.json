@@ -4,7 +4,7 @@
   "years": [
     {
       "demo": false,
-      "updatedAt": "2026-12-05T23:36:05.690123+00:00",
+      "updatedAt": "2026-12-06T01:27:10.682556+00:00",
       "projects": [
         {
           "id": "project-03",
@@ -75,16 +75,16 @@
             {
               "id": "p3-272aa720132dd44f",
               "name": "CaiTianyu",
-              "submittedAt": "2026-12-05T14:26:19+08:00",
+              "submittedAt": "2026-12-06T09:00:51+08:00",
               "metrics": {
-                "rounds": 3482279,
-                "movementSteps": 5939717
+                "rounds": 2347397,
+                "movementSteps": 4334236
               },
               "source": {
                 "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/CaiTianyu524370910272project/issues/7",
-                "runId": "7F6CC971",
+                "runId": "07A03638",
                 "configuration": "p3-release",
-                "commit": "bd0d115996298648a6ad208ad0cf5fa05bb51257",
+                "commit": "a9a18deb4d4e91dd6b386ddc750637d6f8d52dc4",
                 "event": "release",
                 "tag": "p3",
                 "workflow": "release.yaml@refs/tags/p3"
@@ -973,6 +973,26 @@
               "caseSetIdentity": null
             },
             {
+              "id": "p3-eb5602ea1ec828db",
+              "name": "YinYuyao",
+              "submittedAt": "2026-12-06T08:38:36+08:00",
+              "metrics": {
+                "rounds": 4429786,
+                "movementSteps": 6115555
+              },
+              "source": {
+                "issue": "https://focs.gc.sjtu.edu.cn/git/ece281s1/YinYuyao523370910148project/issues/6",
+                "runId": "57B2B5D0",
+                "configuration": "p3-release",
+                "commit": "3cea23a2a281263e5c350adfb4f22e4fcb1f864a",
+                "event": "release",
+                "tag": "p3",
+                "workflow": "release.yaml@refs/tags/p3"
+              },
+              "released": true,
+              "caseSetIdentity": null
+            },
+            {
               "id": "p3-d945667728a5bd8e",
               "name": "YingYujie",
               "submittedAt": "2026-12-04T03:37:04+08:00",
@@ -1256,8 +1276,8 @@
           "coverage": {
             "total": 103,
             "withResults": 77,
-            "complete": 61,
-            "failedOrIncomplete": 16,
+            "complete": 62,
+            "failedOrIncomplete": 15,
             "noVisibleResult": 26
           }
         }
