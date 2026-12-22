@@ -1,4 +1,4 @@
-# ECE2810J Fall 2026 · Project 3 Task 3
+# ECE2810J Fall 2026 · Project 3 LeaderBoard
 
 Website: https://Doyona.github.io/SJTU-GC-ECE2810J-26FA/
 
